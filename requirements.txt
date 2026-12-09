@@ -1,0 +1,4 @@
+tzdata
+edge-tts
+requests
+python-dotenv

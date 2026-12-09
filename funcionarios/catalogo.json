@@ -1,0 +1,334 @@
+{
+ "ordem": [
+  "cacador",
+  "viabilidade",
+  "estrategista",
+  "pedreiro",
+  "pauteiro",
+  "roteirista",
+  "narrador",
+  "editor",
+  "designer",
+  "auditor",
+  "shorteiro",
+  "carteiro",
+  "analista",
+  "bibliotecario",
+  "demolidor"
+ ],
+ "fluxo_video": [
+  "pauteiro",
+  "roteirista",
+  "narrador",
+  "editor",
+  "designer",
+  "auditor",
+  "carteiro"
+ ],
+ "modelos": {
+  "producao": "sonnet",
+  "leve": "haiku"
+ },
+ "funcionarios": {
+  "cacador": {
+   "nome": "Caçador de nichos",
+   "emoji": "🔭",
+   "cor": "#5ad1ff",
+   "predio": "ideias",
+   "modelo": "producao",
+   "max_usd": 3.0,
+   "reserva": true,
+   "descricao": "Procura nichos e canais que estão crescendo.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "viabilidade": {
+   "nome": "Analista de viabilidade",
+   "emoji": "📐",
+   "cor": "#8ef0c2",
+   "predio": "ideias",
+   "modelo": "producao",
+   "max_usd": 2.5,
+   "reserva": true,
+   "descricao": "Diz se vale abrir uma casa para uma oportunidade.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "estrategista": {
+   "nome": "Estrategista de canal",
+   "emoji": "🧭",
+   "cor": "#7fb3ff",
+   "predio": "central",
+   "modelo": "producao",
+   "max_usd": 3.0,
+   "reserva": false,
+   "descricao": "Analisa um canal com dados reais e propõe 5 temas.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "pedreiro": {
+   "nome": "Pedreiro",
+   "emoji": "🧱",
+   "cor": "#f3b562",
+   "predio": "oficina",
+   "modelo": "producao",
+   "max_usd": 3.0,
+   "reserva": false,
+   "descricao": "Constrói ou reforma uma casa (canal) e a memória dela.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "pauteiro": {
+   "nome": "Pauteiro",
+   "emoji": "🗂️",
+   "cor": "#ffd166",
+   "predio": "casa",
+   "modelo": "producao",
+   "max_usd": 2.0,
+   "reserva": true,
+   "descricao": "Escolhe tema e título do próximo vídeo.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "roteirista": {
+   "nome": "Roteirista",
+   "emoji": "✍️",
+   "cor": "#c9a6ff",
+   "predio": "casa",
+   "modelo": "producao",
+   "max_usd": 5.0,
+   "reserva": false,
+   "descricao": "Pesquisa com fontes e escreve o roteiro.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "narrador": {
+   "nome": "Narrador",
+   "emoji": "🎙️",
+   "cor": "#ff9f7a",
+   "predio": "casa",
+   "modelo": "producao",
+   "max_usd": 3.0,
+   "reserva": false,
+   "descricao": "Narração, limpeza, legenda (SRT).",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "editor": {
+   "nome": "Editor",
+   "emoji": "🎬",
+   "cor": "#7ae582",
+   "predio": "casa",
+   "modelo": "producao",
+   "max_usd": 8.0,
+   "reserva": false,
+   "descricao": "Mídia, decupagem, montagem, som e conferência.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "designer": {
+   "nome": "Designer",
+   "emoji": "🎨",
+   "cor": "#ff6fa8",
+   "predio": "casa",
+   "modelo": "producao",
+   "max_usd": 3.0,
+   "reserva": true,
+   "descricao": "Texto da capa (aprovação) e arte da capa.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "auditor": {
+   "nome": "Auditor",
+   "emoji": "🔎",
+   "cor": "#ffe066",
+   "predio": "prefeitura",
+   "modelo": "producao",
+   "max_usd": 3.0,
+   "reserva": false,
+   "descricao": "Confere tudo, dá nota e monta o pacote; recebe os recados da pessoa.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "shorteiro": {
+   "nome": "Shorteiro",
+   "emoji": "✂️",
+   "cor": "#5ee6d0",
+   "predio": "casa",
+   "modelo": "leve",
+   "max_usd": 2.0,
+   "reserva": true,
+   "descricao": "Corta Shorts/Reels do vídeo longo.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "carteiro": {
+   "nome": "Carteiro",
+   "emoji": "📮",
+   "cor": "#ffa94d",
+   "predio": "correio",
+   "modelo": "leve",
+   "max_usd": 1.0,
+   "reserva": true,
+   "descricao": "Monta o pacote final no Correio.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "analista": {
+   "nome": "Analista de desempenho",
+   "emoji": "📊",
+   "cor": "#b197fc",
+   "predio": "prefeitura",
+   "modelo": "producao",
+   "max_usd": 2.5,
+   "reserva": false,
+   "descricao": "Nota semanal A–F por casa.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "bibliotecario": {
+   "nome": "Bibliotecário",
+   "emoji": "📚",
+   "cor": "#a0c4ff",
+   "predio": "arquivo",
+   "modelo": "leve",
+   "max_usd": 1.0,
+   "reserva": true,
+   "descricao": "Organiza a memória e as lições.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  },
+  "demolidor": {
+   "nome": "Demolidor",
+   "emoji": "🏚️",
+   "cor": "#adb5bd",
+   "predio": "oficina",
+   "modelo": "leve",
+   "max_usd": 1.5,
+   "reserva": false,
+   "descricao": "Arquiva um canal parado com autópsia.",
+   "ferramentas": [
+    "Read",
+    "Write",
+    "Edit",
+    "Grep",
+    "Glob",
+    "Bash",
+    "WebSearch",
+    "WebFetch"
+   ]
+  }
+ }
+}

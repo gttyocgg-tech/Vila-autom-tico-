@@ -1,0 +1,17 @@
+{
+  "nome": "Vila Dark",
+  "modo_gravacao": true,
+  "porta": 4790,
+  "vagas_operario": 2,
+  "tentar_energia_min": 15,
+  "tempo_max_tarefa_s": 3600,
+  "simular": false,
+  "modelos": {"producao": "sonnet", "leve": "haiku"},
+  "energia": {"teto_dia_pct": 14.3, "reserva_pct": 2, "estimativa_semana_usd": 200,
+              "reset_dia": 0, "reset_hora": 0, "fuso": "America/Fortaleza"},
+  "paradas": {"pauteiro": "tema", "narrador": "voz", "designer": "capa", "auditor": "entrega"},
+  "analise": {"ligada": false},
+  "audio": {"motor": "edge-tts"},
+  "imagem": {"motor": "codex", "texto_da_capa": "sempre por codigo"},
+  "midia": {"ligado": true, "creditos": "creditos.csv"}
+}
